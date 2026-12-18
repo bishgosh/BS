@@ -615,3 +615,103 @@ button { -webkit-tap-highlight-color: transparent; }
   .guest-date { display: none; }
   .frequency-card { flex-basis: 130px; }
 }
+
+
+/* =========================================
+   BISHGOSH BRAINROT CINEMA
+========================================= */
+
+.brainrot-panel {
+  overflow: hidden;
+  padding-bottom: 15px;
+  background: #fffafd;
+}
+
+.brainrot-live {
+  color: white;
+  font-size: 9px;
+  animation: brainrotBlink 1.5s infinite;
+}
+
+@keyframes brainrotBlink {
+  50% { opacity: .4; }
+}
+
+.brainrot-intro {
+  padding: 14px 15px 10px;
+  text-align: center;
+}
+
+.brainrot-intro p {
+  color: #80a991;
+  font: 9px "DM Mono", monospace;
+  letter-spacing: .12em;
+}
+
+.brainrot-intro h2 {
+  margin: 8px 0;
+  color: #ff1493;
+  font: 30px Georgia, serif;
+  font-style: italic;
+}
+
+.brainrot-intro span {
+  color: #77968c;
+  font: 13px Pacifico, cursive;
+}
+
+.brainrot-screen {
+  margin: 5px 14px;
+  padding: 9px;
+  border: 2px solid #ff9dd2;
+  background: linear-gradient(135deg,#fff0f8,#e6f7f0);
+  box-shadow: 0 5px 18px #ff149322;
+}
+
+.brainrot-screen-top,
+.brainrot-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 3px;
+  color: #d82c8a;
+  font: 8px "DM Mono", monospace;
+  letter-spacing: .07em;
+}
+
+.brainrot-video {
+  display: block;
+  width: 100%;
+  max-height: 580px;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #17121b;
+  border: 1px solid #f6c4df;
+}
+
+.brainrot-caption {
+  color: #739c89;
+  font-size: 7px;
+}
+
+.brainrot-footer {
+  margin: 12px 10px 0;
+  color: #8ca69c;
+  font: 8px "DM Mono", monospace;
+  letter-spacing: .07em;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .brainrot-intro h2 {
+    font-size: 25px;
+  }
+
+  .brainrot-screen {
+    margin: 5px 9px;
+  }
+
+  .brainrot-caption {
+    flex-wrap: wrap;
+  }
+}
