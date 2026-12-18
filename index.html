@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,15 +5,32 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#100d16">
   <title>BISHGOSH ★ the internet is yours</title>
-
   <link rel="stylesheet" href="styles.css">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body id="top">
+
+  <!-- FIXED RETRO MUSIC PLAYER -->
+  <div class="bg-music-player" role="region" aria-label="BISHGOSH music player">
+    <div class="bg-player-brand">♡ BISHGOSH RADIO</div>
+    <button id="previousTrack" type="button" aria-label="Previous track" title="Previous track">⏮</button>
+    <button id="playPause" class="main-play-button" type="button" aria-label="Play music" title="Play / pause">▶</button>
+    <button id="nextTrack" type="button" aria-label="Next track" title="Next track">⏭</button>
+
+    <div class="bg-track-info" aria-live="polite">
+      <strong id="trackTitle">SOLFEGGIO SOUND JOURNEY</strong>
+      <small id="trackFrequency">PRESS PLAY TO BEGIN ♡</small>
+    </div>
+
+    <span id="currentTime" class="player-time">0:00</span>
+    <input type="range" id="musicProgress" min="0" max="100" value="0" step="0.1" aria-label="Track progress">
+    <span id="duration" class="player-time">0:00</span>
+    <button id="muteButton" type="button" aria-label="Mute music" title="Mute / unmute">♫</button>
+    <audio id="bgAudio" preload="metadata"></audio>
+  </div>
 
   <div class="sparkle sparkle-one">✦</div>
   <div class="sparkle sparkle-two">♡</div>
@@ -25,23 +41,13 @@
 
     <!-- HEADER -->
     <header class="masthead">
-
       <div class="masthead-top">
-        <a class="wordmark" href="index.html">
-          BISH<span>GOSH</span><sup>®</sup>
-        </a>
-
-        <p class="tagline">
-          a little corner of the internet <span>♡</span>
-        </p>
-
-        <div class="status">
-          <i></i> ONLINE & IN OUR OWN WORLD
-        </div>
+        <a class="wordmark" href="index.html">BISH<span>GOSH</span><sup>®</sup></a>
+        <p class="tagline">a little corner of the internet <span>♡</span></p>
+        <div class="status"><i></i> ONLINE & IN OUR OWN WORLD</div>
       </div>
 
-      <!-- NAVIGATION -->
-      <nav class="main-nav">
+      <nav class="main-nav" aria-label="Main navigation">
         <a href="index.html" class="active">HOME</a>
         <a href="about.html">THE STORY</a>
         <a href="journal.html">JOURNAL</a>
@@ -55,9 +61,7 @@
         <span>✧ WELCOME TO BISHGOSH</span>
         <span>★ GOOD THINGS LIVE HERE</span>
       </div>
-
     </header>
-
 
     <!-- MAIN CONTENT -->
     <main class="layout">
@@ -65,38 +69,19 @@
       <!-- LEFT COLUMN -->
       <aside class="left-column">
 
-        <!-- PROFILE -->
         <section class="panel profile-panel">
-
           <div class="panel-heading">
-            <span>THE GIRL / THE BRAND</span>
-            <span>✧ 01</span>
+            <span>THE GIRL / THE BRAND</span><span>✧ 01</span>
           </div>
 
           <div class="profile-art">
-
-            <div class="profile-sticker sticker-top">
-              100%<br>YOU
-            </div>
-
-            <div class="profile-monogram">
-              B<span>G</span>
-            </div>
-
-            <div class="profile-sticker sticker-bottom">
-              EST.<br>20XX ♡
-            </div>
-
+            <div class="profile-sticker sticker-top">100%<br>YOU</div>
+            <div class="profile-monogram">B<span>G</span></div>
+            <div class="profile-sticker sticker-bottom">EST.<br>20XX ♡</div>
           </div>
 
-          <h1 class="profile-name">
-            BISHGOSH <span>♡</span>
-          </h1>
-
-          <p class="profile-blurb">
-            A creative little universe for the curious,
-            the nostalgic and the unapologetically extra.
-          </p>
+          <h1 class="profile-name">BISHGOSH <span>♡</span></h1>
+          <p class="profile-blurb">A creative little universe for the curious, the nostalgic and the unapologetically extra.</p>
 
           <div class="profile-facts">
             <p><b>MOOD:</b> daydreaming</p>
@@ -104,265 +89,302 @@
             <p><b>CURRENT OBSESSION:</b> everything</p>
           </div>
 
-          <a class="text-link" href="about.html">
-            GET TO KNOW US ↗
-          </a>
-
+          <a class="text-link" href="about.html">GET TO KNOW US ↗</a>
         </section>
 
-
-        <!-- ABOUT -->
         <section class="panel mini-panel">
-
-          <div class="panel-heading">
-            <span>ABOUT THIS PLACE</span>
-            <span>♡</span>
-          </div>
-
-          <p class="handwritten">
-            A space to collect ideas, find inspiration,
-            get lost and have a little fun.
-          </p>
-
-          <a class="arrow-link" href="about.html">
-            READ OUR STORY <span>↗</span>
-          </a>
-
+          <div class="panel-heading"><span>ABOUT THIS PLACE</span><span>♡</span></div>
+          <p class="handwritten">A space to collect ideas, find inspiration, get lost and have a little fun.</p>
+          <a class="arrow-link" href="about.html">READ OUR STORY <span>↗</span></a>
         </section>
 
-
-        <!-- MUSIC -->
+        <!-- MINI NOW PLAYING PANEL -->
         <section class="panel mini-panel music-panel">
-
-          <div class="panel-heading">
-            <span>NOW PLAYING</span>
-            <span>♫</span>
-          </div>
-
+          <div class="panel-heading"><span>NOW PLAYING</span><span>♫</span></div>
           <div class="track">
-
-            <div class="play-icon">▶</div>
-
+            <div class="play-icon" aria-hidden="true">♫</div>
             <div>
-              <b>YOUR NEXT FAVOURITE SONG</b>
-              <small>soundtrack pending...</small>
+              <b id="sideTrackTitle">SOLFEGGIO SOUND JOURNEY</b>
+              <small id="sideTrackFrequency">Choose a frequency below ♡</small>
             </div>
-
           </div>
-
-          <div class="fake-progress">
-            <span></span>
-          </div>
-
-          <p class="tiny-note">
-            ♫ music makes everything better ♫
-          </p>
-
+          <div class="fake-progress"><span id="sideProgress"></span></div>
+          <p class="tiny-note">♫ music makes everything better ♫</p>
         </section>
 
-        <div class="side-quote">
-          "pretty things<br>for curious minds"
-          <span>♡</span>
-        </div>
-
+        <div class="side-quote">"pretty things<br>for curious minds"<span>♡</span></div>
       </aside>
-
 
       <!-- RIGHT COLUMN -->
       <section class="right-column">
 
-        <!-- WELCOME -->
         <section class="welcome panel">
-
           <div class="welcome-copy">
-
-            <p class="eyebrow">
-              ★ YOU MADE IT ★
-            </p>
-
-            <h2>
-              Welcome to<br>
-              <em>our little world.</em>
-            </h2>
-
-            <p>
-              Think of this as your personal backstage pass.
-              Have a look around, click on something that
-              catches your eye and stay awhile.
-            </p>
-
-            <a class="pink-button" href="about.html">
-              COME ON IN <span>↗</span>
-            </a>
-
+            <p class="eyebrow">★ YOU MADE IT ★</p>
+            <h2>Welcome to<br><em>our little world.</em></h2>
+            <p>Think of this as your personal backstage pass. Have a look around, click on something that catches your eye and stay awhile.</p>
+            <a class="pink-button" href="about.html">COME ON IN <span>↗</span></a>
           </div>
 
-          <div class="welcome-doodle">
+          <div class="welcome-doodle" aria-hidden="true">
             <span class="doodle-heart">♡</span>
             <span class="doodle-star">✦</span>
             <span class="doodle-word">be<br>yourself!</span>
             <span class="doodle-spark">✧</span>
           </div>
-
-          <span class="corner-note">
-            EST. IN A DAYDREAM
-          </span>
-
+          <span class="corner-note">EST. IN A DAYDREAM</span>
         </section>
 
+        <!-- SOLFEGGIO FREQUENCY ALBUM -->
+        <section class="panel solfeggio-panel">
+          <div class="panel-heading">
+            <span>♡ THE SOLFEGGIO COLLECTION</span>
+            <span>♫ 09 FREQUENCIES</span>
+          </div>
+          <p class="section-intro">Find your frequency. Stay awhile. ♡</p>
 
-        <!-- DIRECTORY -->
+          <div class="frequency-carousel" aria-label="Solfeggio frequency albums">
+            <button class="frequency-card freq-174" type="button" data-track="0">
+              <span>01 / GROUNDING</span><strong>174</strong><small>HZ · CALM</small><b>♡</b>
+            </button>
+            <button class="frequency-card freq-258" type="button" data-track="1">
+              <span>02 / BALANCE</span><strong>258</strong><small>HZ · RENEWAL</small><b>✧</b>
+            </button>
+            <button class="frequency-card freq-396" type="button" data-track="2">
+              <span>03 / RELEASE</span><strong>396</strong><small>HZ · FREEDOM</small><b>♡</b>
+            </button>
+            <button class="frequency-card freq-417" type="button" data-track="3">
+              <span>04 / CHANGE</span><strong>417</strong><small>HZ · NEW BEGINNINGS</small><b>✦</b>
+            </button>
+            <button class="frequency-card freq-528" type="button" data-track="4">
+              <span>05 / LOVE</span><strong>528</strong><small>HZ · HARMONY</small><b>♡</b>
+            </button>
+            <button class="frequency-card freq-639" type="button" data-track="5">
+              <span>06 / CONNECTION</span><strong>639</strong><small>HZ · LOVE</small><b>✧</b>
+            </button>
+            <button class="frequency-card freq-741" type="button" data-track="6">
+              <span>07 / CLARITY</span><strong>741</strong><small>HZ · EXPRESSION</small><b>♡</b>
+            </button>
+            <button class="frequency-card freq-852" type="button" data-track="7">
+              <span>08 / INTUITION</span><strong>852</strong><small>HZ · AWARENESS</small><b>✦</b>
+            </button>
+            <button class="frequency-card freq-963" type="button" data-track="8">
+              <span>09 / SPIRIT</span><strong>963</strong><small>HZ · PEACE</small><b>♡</b>
+            </button>
+          </div>
+          <p class="tiny-note album-note">♡ CLICK AN ALBUM TO LISTEN · SWIPE TO EXPLORE ♡</p>
+          <p class="audio-note">Music begins when you press play. Add your licensed audio files to the <code>audio</code> folder to activate the collection.</p>
+        </section>
+
         <section class="panel directory-panel">
-
           <div class="panel-heading">
             <span>THE BISHGOSH DIRECTORY</span>
             <a href="archive.html">VIEW ALL ↗</a>
           </div>
-
-          <p class="section-intro">
-            Pick a door. You never know what you'll find.
-          </p>
+          <p class="section-intro">Pick a door. You never know what you'll find.</p>
 
           <div class="directory-grid">
-
             <a class="directory-card card-pink" href="journal.html">
-              <span class="card-number">01 / WORDS</span>
-              <span class="card-icon">✎</span>
-              <strong>THE JOURNAL</strong>
-              <small>thoughts, notes & little stories</small>
-              <span class="card-go">↗</span>
+              <span class="card-number">01 / WORDS</span><span class="card-icon">✎</span>
+              <strong>THE JOURNAL</strong><small>thoughts, notes & little stories</small><span class="card-go">↗</span>
             </a>
-
             <a class="directory-card card-lilac" href="archive.html">
-              <span class="card-number">02 / FINDS</span>
-              <span class="card-icon">✧</span>
-              <strong>THE ARCHIVE</strong>
-              <small>inspiration worth keeping</small>
-              <span class="card-go">↗</span>
+              <span class="card-number">02 / FINDS</span><span class="card-icon">✧</span>
+              <strong>THE ARCHIVE</strong><small>inspiration worth keeping</small><span class="card-go">↗</span>
             </a>
-
             <a class="directory-card card-blue" href="moodboard.html">
-              <span class="card-number">03 / VISUALS</span>
-              <span class="card-icon">♡</span>
-              <strong>MOODBOARD</strong>
-              <small>colours, culture & curiosities</small>
-              <span class="card-go">↗</span>
+              <span class="card-number">03 / VISUALS</span><span class="card-icon">♡</span>
+              <strong>MOODBOARD</strong><small>colours, culture & curiosities</small><span class="card-go">↗</span>
             </a>
-
             <a class="directory-card card-yellow" href="about.html">
-              <span class="card-number">04 / US</span>
-              <span class="card-icon">★</span>
-              <strong>THE STORY</strong>
-              <small>who, what & why BISHGOSH</small>
-              <span class="card-go">↗</span>
+              <span class="card-number">04 / US</span><span class="card-icon">★</span>
+              <strong>THE STORY</strong><small>who, what & why BISHGOSH</small><span class="card-go">↗</span>
             </a>
-
           </div>
         </section>
 
-
-        <!-- LATEST FEATURE -->
         <section class="panel latest-panel">
-
-          <div class="panel-heading">
-            <span>FRESH OFF THE PRESS</span>
-            <span class="new-label">NEW!</span>
-          </div>
-
+          <div class="panel-heading"><span>FRESH OFF THE PRESS</span><span class="new-label">NEW!</span></div>
           <div class="latest-content">
-
             <div class="issue-art">
-              <span>BG</span>
-              <small>ISSUE Nº 001</small>
-              <b>THE<br>GOOD<br>STUFF.</b>
-              <i>♡</i>
+              <span>BG</span><small>ISSUE Nº 001</small><b>THE<br>GOOD<br>STUFF.</b><i>♡</i>
             </div>
-
             <div class="latest-text">
-
-              <p class="eyebrow">
-                THE FIRST EDITION · COMING SOON
-              </p>
-
-              <h3>
-                A little something<br>
-                to get us started.
-              </h3>
-
-              <p>
-                This is where new projects, favourite finds,
-                updates and things we're excited about will live.
-              </p>
-
-              <a class="text-link" href="journal.html">
-                TAKE A PEEK ↗
-              </a>
-
+              <p class="eyebrow">THE FIRST EDITION · COMING SOON</p>
+              <h3>A little something<br>to get us started.</h3>
+              <p>This is where new projects, favourite finds, updates and things we're excited about will live.</p>
+              <a class="text-link" href="journal.html">TAKE A PEEK ↗</a>
             </div>
-
           </div>
-
         </section>
 
-
-        <!-- GUESTBOOK -->
         <section class="panel guestbook">
-
-          <div class="panel-heading">
-            <span>THE GUESTBOOK</span>
-            <a href="contact.html">LEAVE A NOTE ↗</a>
-          </div>
-
+          <div class="panel-heading"><span>THE GUESTBOOK</span><a href="contact.html">LEAVE A NOTE ↗</a></div>
           <div class="guestbook-row">
-
             <div class="guest-avatar">♡</div>
-
-            <div>
-              <b>YOU, PROBABLY</b>
-              <p>“Just stopping by to say hi!”</p>
-            </div>
-
+            <div><b>YOU, PROBABLY</b><p>“Just stopping by to say hi!”</p></div>
             <span class="guest-date">JUST NOW</span>
-
           </div>
-
           <div class="guestbook-row">
-
             <div class="guest-avatar avatar-lilac">✦</div>
-
-            <div>
-              <b>THE INTERNET</b>
-              <p>“Make yourself at home.”</p>
-            </div>
-
+            <div><b>THE INTERNET</b><p>“Make yourself at home.”</p></div>
             <span class="guest-date">ALWAYS</span>
-
           </div>
-
         </section>
-
       </section>
-
     </main>
 
-
-    <!-- FOOTER -->
     <footer class="footer">
-
       <span>© BISHGOSH 2026</span>
-
-      <span>
-        MADE WITH A LITTLE BIT OF MAGIC <b>♡</b>
-      </span>
-
-      <a href="#top"
-         onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">
-        BACK TO TOP ↑
-      </a>
-
+      <span>MADE WITH A LITTLE BIT OF MAGIC <b>♡</b></span>
+      <a href="#top">BACK TO TOP ↑</a>
     </footer>
-
   </div>
 
+  <script>
+    // Add your own licensed MP3 files to the /audio folder using these filenames.
+    const tracks = [
+      { title: "Grounding & Calm", frequency: "174 Hz", src: "audio/174hz.mp3" },
+      { title: "Balance & Renewal", frequency: "258 Hz", src: "audio/258hz.mp3" },
+      { title: "Release & Freedom", frequency: "396 Hz", src: "audio/396hz.mp3" },
+      { title: "Change & New Beginnings", frequency: "417 Hz", src: "audio/417hz.mp3" },
+      { title: "Love & Harmony", frequency: "528 Hz", src: "audio/528hz.mp3" },
+      { title: "Love & Connection", frequency: "639 Hz", src: "audio/639hz.mp3" },
+      { title: "Clarity & Expression", frequency: "741 Hz", src: "audio/741hz.mp3" },
+      { title: "Intuition & Awareness", frequency: "852 Hz", src: "audio/852hz.mp3" },
+      { title: "Peace & Spiritual Connection", frequency: "963 Hz", src: "audio/963hz.mp3" }
+    ];
+
+    const audio = document.getElementById("bgAudio");
+    const playButton = document.getElementById("playPause");
+    const progress = document.getElementById("musicProgress");
+    let currentTrack = 0;
+
+    const titleEl = document.getElementById("trackTitle");
+    const frequencyEl = document.getElementById("trackFrequency");
+    const sideTitleEl = document.getElementById("sideTrackTitle");
+    const sideFrequencyEl = document.getElementById("sideTrackFrequency");
+
+    function formatTime(value) {
+      if (!Number.isFinite(value)) return "0:00";
+      const mins = Math.floor(value / 60);
+      const secs = Math.floor(value % 60);
+      return mins + ":" + String(secs).padStart(2, "0");
+    }
+
+    function updateTrackDisplay() {
+      const track = tracks[currentTrack];
+      titleEl.textContent = track.title;
+      frequencyEl.textContent = track.frequency + " · SOLFEGGIO RADIO ♡";
+      sideTitleEl.textContent = track.title.toUpperCase();
+      sideFrequencyEl.textContent = track.frequency + " · NOW PLAYING ♡";
+
+      document.querySelectorAll(".frequency-card").forEach(card => {
+        const active = Number(card.dataset.track) === currentTrack;
+        card.classList.toggle("active", active);
+        if (active) card.setAttribute("aria-current", "true");
+        else card.removeAttribute("aria-current");
+      });
+    }
+
+    function loadTrack(index, shouldPlay = false) {
+      currentTrack = (index + tracks.length) % tracks.length;
+      audio.src = tracks[currentTrack].src;
+      audio.load();
+      updateTrackDisplay();
+      progress.value = 0;
+      document.getElementById("currentTime").textContent = "0:00";
+      document.getElementById("duration").textContent = "0:00";
+      document.getElementById("sideProgress").style.width = "0%";
+
+      if (shouldPlay) {
+        audio.play().then(() => {
+          playButton.textContent = "Ⅱ";
+          playButton.setAttribute("aria-label", "Pause music");
+        }).catch(() => {
+          playButton.textContent = "▶";
+          playButton.setAttribute("aria-label", "Play music");
+        });
+      } else {
+        playButton.textContent = "▶";
+        playButton.setAttribute("aria-label", "Play music");
+      }
+    }
+
+    function togglePlayback() {
+      if (audio.paused) {
+        if (!audio.src) loadTrack(currentTrack);
+        audio.play().then(() => {
+          playButton.textContent = "Ⅱ";
+          playButton.setAttribute("aria-label", "Pause music");
+        }).catch(() => {
+          playButton.textContent = "▶";
+          playButton.setAttribute("aria-label", "Play music");
+        });
+      } else {
+        audio.pause();
+        playButton.textContent = "▶";
+        playButton.setAttribute("aria-label", "Play music");
+      }
+    }
+
+    function goNext() {
+      loadTrack(currentTrack + 1, true);
+    }
+
+    function goPrevious() {
+      if (audio.currentTime > 3) {
+        audio.currentTime = 0;
+      } else {
+        loadTrack(currentTrack - 1, true);
+      }
+    }
+
+    playButton.addEventListener("click", togglePlayback);
+    document.getElementById("nextTrack").addEventListener("click", goNext);
+    document.getElementById("previousTrack").addEventListener("click", goPrevious);
+
+    document.getElementById("muteButton").addEventListener("click", function () {
+      audio.muted = !audio.muted;
+      this.textContent = audio.muted ? "×" : "♫";
+      this.setAttribute("aria-label", audio.muted ? "Unmute music" : "Mute music");
+    });
+
+    audio.addEventListener("ended", goNext);
+
+    audio.addEventListener("timeupdate", () => {
+      if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
+      const percent = (audio.currentTime / audio.duration) * 100;
+      progress.value = percent;
+      document.getElementById("currentTime").textContent = formatTime(audio.currentTime);
+      document.getElementById("duration").textContent = formatTime(audio.duration);
+      document.getElementById("sideProgress").style.width = percent + "%";
+    });
+
+    audio.addEventListener("play", () => {
+      playButton.textContent = "Ⅱ";
+      playButton.setAttribute("aria-label", "Pause music");
+    });
+
+    audio.addEventListener("pause", () => {
+      playButton.textContent = "▶";
+      playButton.setAttribute("aria-label", "Play music");
+    });
+
+    progress.addEventListener("input", () => {
+      if (Number.isFinite(audio.duration) && audio.duration > 0) {
+        audio.currentTime = (Number(progress.value) / 100) * audio.duration;
+      }
+    });
+
+    document.querySelectorAll(".frequency-card").forEach(card => {
+      card.addEventListener("click", () => {
+        loadTrack(Number(card.dataset.track), true);
+      });
+    });
+
+    // Load the first track, but do not autoplay: browsers block unsolicited audio.
+    loadTrack(0);
+  </script>
 </body>
 </html>
