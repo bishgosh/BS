@@ -1,6 +1,5 @@
-
 /* ==================================================
-   BISHGOSH
+   BISHSTIM
    BRATZ ENERGY / Y2K EDITORIAL / COSMOPOLITAN
    Same layout. New attitude.
 ================================================== */
@@ -19,6 +18,8 @@
   --muted: #73847d;
   --border: #c9d9d2;
   --black: #151515;
+  --text-pink: #c80064;
+  --text-pink-soft: #a84a75;
 }
 
 * {
@@ -33,12 +34,21 @@ html {
 body {
   margin: 0;
   padding: 85px 18px 50px;
-  background:
-    radial-gradient(ellipse at 5% 10%, #f8dce9 0%, transparent 30%),
-    radial-gradient(ellipse at 90% 15%, #d7ece9 0%, transparent 35%),
-    #f6f7f2;
-  color: var(--ink);
+  background: transparent;
+  color: var(--text-pink);
   font-family: "DM Sans", Arial, sans-serif;
+}
+
+/* Photo background (fixed layer, so it also stays put on iPhones) */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100lvh;
+  z-index: -2;
+  background: #f4f2f2 url("background.jpg") center / cover no-repeat;
 }
 
 a {
@@ -79,7 +89,7 @@ button {
   background: rgba(248,247,242,.97);
   border-bottom: 2px solid var(--pink);
   box-shadow: 0 4px 18px #172d2918;
-  color: var(--ink);
+  color: var(--text-pink);
   font-family: "DM Mono", monospace;
   backdrop-filter: blur(12px);
 }
@@ -99,7 +109,7 @@ button {
   border: 1px solid var(--ink);
   border-radius: 0;
   background: transparent;
-  color: var(--ink);
+  color: var(--text-pink);
   cursor: pointer;
   font-size: 12px;
   transition: .2s ease;
@@ -130,7 +140,7 @@ button {
 
 .bg-track-info strong {
   overflow: hidden;
-  color: var(--ink);
+  color: var(--text-pink);
   font-size: 9px;
   letter-spacing: .06em;
   text-overflow: ellipsis;
@@ -146,7 +156,7 @@ button {
 }
 
 .player-time {
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font-size: 9px;
   white-space: nowrap;
 }
@@ -163,7 +173,7 @@ button {
 
 .masthead {
   padding: 22px 25px 0;
-  background: var(--cream);
+  background: rgba(249,248,243,.86);
   border: 1px solid var(--ink);
   box-shadow: 5px 5px 0 var(--ink);
 }
@@ -177,7 +187,7 @@ button {
 }
 
 .wordmark {
-  color: var(--black);
+  color: var(--text-pink);
   font-family: "DM Sans", Arial, sans-serif;
   font-size: clamp(2.2rem, 6vw, 4.2rem);
   font-weight: 900;
@@ -198,7 +208,7 @@ button {
 }
 
 .tagline {
-  color: var(--ink);
+  color: var(--text-pink);
   font-family: "DM Sans", Arial, sans-serif;
   font-size: 10px;
   font-weight: 700;
@@ -211,7 +221,7 @@ button {
 }
 
 .status {
-  color: var(--ink);
+  color: var(--text-pink);
   font: 9px "DM Mono", monospace;
   letter-spacing: .08em;
 }
@@ -237,7 +247,7 @@ button {
 
 .main-nav a {
   padding: 10px 15px;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 10px "DM Mono", monospace;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -289,7 +299,7 @@ button {
 ================================================== */
 
 .panel {
-  background: var(--cream);
+  background: rgba(249,248,243,.86);
   border: 1px solid var(--ink);
   box-shadow: 3px 3px 0 #172d2922;
 }
@@ -396,7 +406,7 @@ button {
 
 .profile-name {
   margin: 0 14px 5px;
-  color: var(--ink);
+  color: var(--text-pink);
   font-size: 19px;
   font-weight: 900;
   letter-spacing: -.04em;
@@ -408,7 +418,7 @@ button {
 
 .profile-blurb {
   margin: 0 14px 14px;
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font-size: 12px;
   line-height: 1.55;
 }
@@ -418,7 +428,7 @@ button {
   padding: 10px;
   border: 1px solid var(--border);
   background: #edf3ee;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 10px/1.9 "DM Mono", monospace;
 }
 
@@ -452,7 +462,7 @@ button {
 
 .handwritten {
   padding: 2px 13px 0;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 600 14px/1.6 "DM Sans", sans-serif;
 }
 
@@ -494,7 +504,7 @@ button {
 }
 
 .track b {
-  color: var(--ink);
+  color: var(--text-pink);
   font-size: 10px;
 }
 
@@ -527,7 +537,7 @@ button {
 
 .side-quote {
   padding: 10px;
-  color: var(--ink);
+  color: var(--text-pink);
   font: italic bold 19px Georgia, serif;
   text-align: center;
   text-transform: uppercase;
@@ -581,7 +591,7 @@ button {
 
 .welcome h2 {
   margin: 10px 0;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 900 clamp(2rem,5vw,3.2rem)/.98 "DM Sans", sans-serif;
   letter-spacing: -.075em;
   text-transform: uppercase;
@@ -594,7 +604,7 @@ button {
 
 .welcome-copy > p:not(.eyebrow) {
   max-width: 340px;
-  color: #536e64;
+  color: var(--text-pink-soft);
   font-size: 12px;
   line-height: 1.65;
 }
@@ -661,7 +671,7 @@ button {
   position: absolute;
   top: 66px;
   left: 42px;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 900 23px/1.1 "DM Sans", sans-serif;
   text-transform: uppercase;
   transform: rotate(-10deg);
@@ -671,7 +681,7 @@ button {
   position: absolute;
   right: 12px;
   bottom: 10px;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 8px "DM Mono", monospace;
   letter-spacing: .1em;
 }
@@ -687,7 +697,7 @@ button {
 
 .section-intro {
   margin: 11px 13px;
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font-size: 11px;
 }
 
@@ -712,7 +722,7 @@ button {
   padding: 13px;
   border: 1px solid var(--ink);
   border-radius: 0;
-  color: var(--ink);
+  color: var(--text-pink);
   cursor: pointer;
   text-align: left;
   box-shadow: 3px 3px 0 #172d2922;
@@ -751,7 +761,7 @@ button {
 
 .freq-174 { background: linear-gradient(145deg,#f3e2d9,#d4e2d0); }
 .freq-258 { background: linear-gradient(145deg,#ded8ee,#b9dce8); }
-.freq-396 { background: linear-gradient(145deg,#f5cfc6,#eaa6ba); }
+.freq-396 { background: linear-gradient(145deg,#fbe5e0,#f7d3de); }
 .freq-417 { background: linear-gradient(145deg,#f2dfbd,#eabed0); }
 .freq-528 { background: linear-gradient(145deg,#d6e8d2,#add9cd); }
 .freq-639 { background: linear-gradient(145deg,#f0d1df,#c4dfd0); }
@@ -770,7 +780,7 @@ button {
 
 .audio-note {
   margin: 10px 14px 0;
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font-size: 10px;
   line-height: 1.5;
 }
@@ -786,7 +796,7 @@ button {
 .brainrot-panel {
   overflow: hidden;
   padding-bottom: 15px;
-  background: var(--cream);
+  background: rgba(249,248,243,.86);
 }
 
 .brainrot-live {
@@ -812,14 +822,14 @@ button {
 
 .brainrot-intro h2 {
   margin: 8px 0;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 900 30px "DM Sans", sans-serif;
   letter-spacing: -.06em;
   text-transform: uppercase;
 }
 
 .brainrot-intro span {
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font: 11px "DM Mono", monospace;
 }
 
@@ -837,7 +847,7 @@ button {
   justify-content: space-between;
   gap: 8px;
   padding: 8px 3px;
-  color: var(--ink);
+  color: var(--text-pink);
   font: bold 8px "DM Mono", monospace;
   letter-spacing: .07em;
 }
@@ -859,7 +869,7 @@ button {
 
 .brainrot-footer {
   margin: 12px 10px 0;
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font: 8px "DM Mono", monospace;
   letter-spacing: .07em;
   text-align: center;
@@ -889,7 +899,7 @@ button {
   overflow: hidden;
   padding: 12px;
   border: 1px solid var(--ink);
-  color: var(--ink);
+  color: var(--text-pink);
   box-shadow: 3px 3px 0 #172d2922;
   transition: .2s;
 }
@@ -899,7 +909,7 @@ button {
   box-shadow: 5px 5px 0 var(--ink);
 }
 
-.card-pink { background: linear-gradient(140deg,#f8d5e5,#f19bc5); }
+.card-pink { background: linear-gradient(140deg,#fdeef5,#fbd3e6); }
 .card-lilac { background: linear-gradient(140deg,#e1eee3,#afd5b7); }
 .card-blue { background: linear-gradient(140deg,#e3f0ef,#9fd1d9); }
 .card-yellow { background: linear-gradient(140deg,#edf0d5,#c7dc9f); }
@@ -973,8 +983,8 @@ button {
   justify-content: space-between;
   overflow: hidden;
   padding: 10px;
-  background: linear-gradient(150deg,#f19bc5,#a8d7d9 60%,#b8d4a7);
-  color: var(--ink);
+  background: linear-gradient(150deg,#fbd3e6,#d3ecec 60%,#b8d4a7);
+  color: var(--text-pink);
   border: 1px solid var(--ink);
 }
 
@@ -1016,14 +1026,14 @@ button {
 
 .latest-text h3 {
   margin: 7px 0;
-  color: var(--ink);
+  color: var(--text-pink);
   font: 900 20px "DM Sans", sans-serif;
   letter-spacing: -.04em;
   text-transform: uppercase;
 }
 
 .latest-text > p:not(.eyebrow) {
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font-size: 11px;
   line-height: 1.55;
 }
@@ -1062,17 +1072,17 @@ button {
 
 .avatar-lilac {
   background: var(--aqua);
-  color: var(--ink);
+  color: var(--text-pink);
 }
 
 .guestbook-row b {
-  color: var(--ink);
+  color: var(--text-pink);
   font: bold 9px "DM Mono", monospace;
 }
 
 .guestbook-row p {
   margin: 3px 0 0;
-  color: var(--muted);
+  color: var(--text-pink-soft);
   font-size: 11px;
 }
 
@@ -1095,7 +1105,7 @@ button {
   margin-top: 17px;
   padding: 15px 3px;
   border-top: 1px solid var(--ink);
-  color: var(--ink);
+  color: var(--text-pink);
   font: 8px "DM Mono", monospace;
   letter-spacing: .08em;
 }
@@ -1326,4 +1336,3 @@ button {
     flex-wrap: wrap;
   }
 }
-
