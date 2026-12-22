@@ -48,7 +48,7 @@ body::before {
   width: 100%;
   height: 100lvh;
   z-index: -2;
-  background: #f4f2f2 url("background.jpg") center / cover no-repeat;
+  background: ##ffe8f8 url("background.jpg") center / cover no-repeat;
 }
 
 a {
@@ -299,7 +299,7 @@ button {
 ================================================== */
 
 .panel {
-  background: rgba(249,248,243,.86);
+  background: rgba(227, 248, 255,.86);
   border: 1px solid var(--ink);
   box-shadow: 3px 3px 0 #172d2922;
 }
@@ -427,7 +427,7 @@ button {
   margin: 0 14px 14px;
   padding: 10px;
   border: 1px solid var(--border);
-  background: #edf3ee;
+  background: #f2f2f2;
   color: var(--text-pink);
   font: 10px/1.9 "DM Mono", monospace;
 }
@@ -517,7 +517,7 @@ button {
 .fake-progress {
   height: 4px;
   margin: 0 12px;
-  background: #dce6df;
+  background: #f0f0f0;
 }
 
 .fake-progress span {
