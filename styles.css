@@ -6,20 +6,20 @@
 
 :root {
   --pink: #23b806;
-  --pink-soft: #f77cba;
-  --pink-pale: #fff0f7;
-  --green: #9ab79a;
-  --green-soft: #dce9dc;
-  --aqua: #a6d9d9;
+  --pink-soft: #fa1b8c;
+  --pink-pale: #ffc9e2;
+  --green: #43c904;
+  --green-soft: #a4dea4;
+  --aqua: #8cf5f5;
   --blue: #a6d4e5;
   --white: #ffffff;
   --cream: #c9c9c9;
-  --ink: #172d29;
-  --muted: ##a5e8cc;
+  --ink: #00382e;
+  --muted: #a5e8cc;
   --border: #c9d9d2;
   --black: #151515;
   --text-pink: #fa009e;
-  --text-pink-soft: #43c904;
+  --text-pink-soft: #eb7cc2;
 }
 
 * {
