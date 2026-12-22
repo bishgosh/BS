@@ -5,7 +5,7 @@
 ================================================== */
 
 :root {
-  --green: #23b806;
+  --pink: #23b806;
   --pink-soft: #f77cba;
   --pink-pale: #fff0f7;
   --green: #9ab79a;
@@ -13,13 +13,13 @@
   --aqua: #a6d9d9;
   --blue: #a6d4e5;
   --white: #ffffff;
-  --silver: #c9c9c9;
+  --cream: #c9c9c9;
   --ink: #172d29;
   --muted: #73847d;
   --border: #c9d9d2;
   --black: #151515;
   --text-pink: #fa009e;
-  --text-green: #43c904;
+  --text-pink-soft: #43c904;
 }
 
 * {
