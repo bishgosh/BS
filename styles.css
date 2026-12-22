@@ -1827,3 +1827,175 @@ body.home-myspace::before {
   .home-myspace .ms-comment { gap: 8px; }
   .home-myspace .ms-comment small { display: none; }
 }
+
+
+
+/* ==================================================
+   SHARED BISHSTIM Y2K PROFILE THEME — ALL INNER PAGES
+   Visual styling only. Page copy and page structures remain intact.
+================================================== */
+body:not(.home-myspace) {
+  background: #dce8e2;
+  color: #355a66;
+}
+body:not(.home-myspace)::before {
+  background:
+    radial-gradient(circle at 12% 18%,#ffffffa8 0 1px,transparent 2px),
+    radial-gradient(circle at 86% 32%,#ffffffa8 0 1px,transparent 2px),
+    linear-gradient(135deg,#d9e8e0 0%,#dce8f4 48%,#f6dce9 100%);
+}
+body:not(.home-myspace) .site-shell { width:min(1040px,100%); }
+body:not(.home-myspace) .masthead {
+  padding:18px 20px 0;
+  border:2px solid #91adc0;
+  background:linear-gradient(180deg,#f9fcff 0%,#dcebf3 100%);
+  box-shadow:0 0 0 3px #d0e0e9,0 4px 0 #829caf,0 8px 18px #55738a26;
+}
+body:not(.home-myspace) .wordmark {
+  color:#24577a;
+  text-shadow:1px 1px #fff,2px 3px #a6c4d6;
+}
+body:not(.home-myspace) .wordmark span { color:#e85caa; }
+body:not(.home-myspace) .tagline,
+body:not(.home-myspace) .status { color:#426c79; }
+body:not(.home-myspace) .main-nav {
+  margin:0 -20px;
+  padding:0;
+  border-top:1px solid #91b4c6;
+  background:linear-gradient(#d7e9f4,#a9c8dc);
+}
+body:not(.home-myspace) .main-nav a {
+  padding:11px 12px;
+  color:#28566d;
+  font-size:9px;
+}
+body:not(.home-myspace) .main-nav a:hover,
+body:not(.home-myspace) .main-nav a.active {
+  background:linear-gradient(#f58cc7,#dc5ba8);
+  color:#fff;
+}
+body:not(.home-myspace) .ticker {
+  margin:0 -20px;
+  background:linear-gradient(90deg,#e96bb2,#9cc8c2,#8db8d7,#d8c8e5);
+  color:#fff;
+  text-shadow:0 1px 2px #4c6675;
+}
+body:not(.home-myspace) .page-section { margin-top:18px; }
+body:not(.home-myspace) .eyebrow {
+  color:#d34f9d;
+  letter-spacing:.14em;
+}
+body:not(.home-myspace) .page-title {
+  color:#397184;
+  text-shadow:1px 1px #fff,2px 3px #b7d5df;
+}
+body:not(.home-myspace) .page-title span { color:#e56eae; }
+body:not(.home-myspace) .section-lead {
+  color:#496975;
+  padding:12px 15px;
+  border:1px solid #c1d9df;
+  background:#f7fbfa;
+  box-shadow:0 2px 0 #b8d1d9;
+}
+body:not(.home-myspace) .panel,
+body:not(.home-myspace) .feed-column,
+body:not(.home-myspace) .faq-list details,
+body:not(.home-myspace) .design-note,
+body:not(.home-myspace) .collection-card,
+body:not(.home-myspace) .paper-story,
+body:not(.home-myspace) .involve-card,
+body:not(.home-myspace) .game-card,
+body:not(.home-myspace) .investor-card {
+  border:1px solid #a9c3cf;
+  background:#fff;
+  color:#355a66;
+  box-shadow:0 3px 0 #d2e0e7,0 6px 15px #617e8e1c;
+}
+body:not(.home-myspace) .panel-heading,
+body:not(.home-myspace) .feed-toolbar {
+  background:linear-gradient(90deg,#ed82bd 0%,#f3a8d1 58%,#c6e0e9 100%);
+  border-bottom:1px solid #c46c9d;
+  color:#573d5d;
+}
+body:not(.home-myspace) .panel-heading a { color:#7b456b; }
+body:not(.home-myspace) .pad,
+body:not(.home-myspace) .content-panel .pad,
+body:not(.home-myspace) .collection-copy,
+body:not(.home-myspace) .paper-story,
+body:not(.home-myspace) .faq-list details {
+  background:#fff;
+  color:#496975;
+}
+body:not(.home-myspace) .pad p,
+body:not(.home-myspace) .pad li,
+body:not(.home-myspace) .design-note p,
+body:not(.home-myspace) .collection-copy p,
+body:not(.home-myspace) .paper-story p,
+body:not(.home-myspace) .faq-list p,
+body:not(.home-myspace) .feed-post p {
+  color:#496975;
+}
+body:not(.home-myspace) h2,
+body:not(.home-myspace) h3,
+body:not(.home-myspace) .design-note h3,
+body:not(.home-myspace) .collection-copy h3,
+body:not(.home-myspace) .faq-list summary {
+  color:#397184;
+}
+body:not(.home-myspace) a { color:#d34f9d; }
+body:not(.home-myspace) a:hover { color:#397d88; }
+body:not(.home-myspace) button,
+body:not(.home-myspace) .pink-button,
+body:not(.home-myspace) input[type="submit"] {
+  border-color:#d66ba9;
+  background:linear-gradient(#f8b4d8,#e982bd);
+  color:#fff;
+  box-shadow:0 2px 0 #bd6c9c;
+}
+body:not(.home-myspace) input,
+body:not(.home-myspace) textarea,
+body:not(.home-myspace) select {
+  border:1px solid #a9c6d0;
+  background:#fbfefe;
+  color:#355a66;
+}
+body:not(.home-myspace) .sketch-box,
+body:not(.home-myspace) .collection-art,
+body:not(.home-myspace) .post-avatar,
+body:not(.home-myspace) .note-number,
+body:not(.home-myspace) .coming-label {
+  border-color:#b4cbd3;
+}
+body:not(.home-myspace) .note-number,
+body:not(.home-myspace) .coming-label {
+  color:#d34f9d;
+}
+body:not(.home-myspace) .roadmap > div,
+body:not(.home-myspace) .social-links a,
+body:not(.home-myspace) .feed-post,
+body:not(.home-myspace) .paper-preview {
+  background:#f1f8f6;
+  border-color:#c7dce0;
+}
+body:not(.home-myspace) .paper-masthead {
+  background:linear-gradient(90deg,#dcebf3,#f6dce9,#dceee5);
+  color:#355a66;
+  border-color:#9ebbc8;
+}
+body:not(.home-myspace) .paper-banner {
+  background:linear-gradient(90deg,#ed82bd,#c4dfe3);
+  color:#fff;
+}
+body:not(.home-myspace) .paper-story h3,
+body:not(.home-myspace) .paper-kicker,
+body:not(.home-myspace) .paper-source { color:#b64e8d; }
+body:not(.home-myspace) .footer {
+  color:#55747e;
+  border-color:#9bbbc5;
+}
+body:not(.home-myspace) .footer a { color:#d34f9d; }
+@media(max-width:760px) {
+  body:not(.home-myspace) .masthead { padding-left:13px; padding-right:13px; }
+  body:not(.home-myspace) .main-nav { margin-left:-13px; margin-right:-13px; }
+  body:not(.home-myspace) .ticker { margin-left:-13px; margin-right:-13px; }
+}
