@@ -1,436 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#100d16">
-  <title>BISHSTIM ★ the internet is yours</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5eee4"><meta name="description" content="BISHSTIM — a wearable wellness and creative biotech fashion project. Explore the concept, development, research and community.">
+<title>BISHSTIM ★ wearable wellness, your way</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body id="top">
-
-  <!-- FIXED RETRO MUSIC PLAYER -->
-  <div class="bg-music-player" role="region" aria-label="BISHSTIM music player">
-    <div class="bg-player-brand">♡ BISHSTIM RADIO</div>
-    <button id="previousTrack" type="button" aria-label="Previous track" title="Previous track">⏮</button>
-    <button id="playPause" class="main-play-button" type="button" aria-label="Play music" title="Play / pause">▶</button>
-    <button id="nextTrack" type="button" aria-label="Next track" title="Next track">⏭</button>
-
-    <div class="bg-track-info" aria-live="polite">
-      <strong id="trackTitle">SOLFEGGIO SOUND JOURNEY</strong>
-      <small id="trackFrequency">PRESS PLAY TO BEGIN ♡</small>
-    </div>
-
-    <span id="currentTime" class="player-time">0:00</span>
-    <input type="range" id="musicProgress" min="0" max="100" value="0" step="0.1" aria-label="Track progress">
-    <span id="duration" class="player-time">0:00</span>
-    <button id="muteButton" type="button" aria-label="Mute music" title="Mute / unmute">♫</button>
-    <audio id="bgAudio" preload="metadata"></audio>
-  </div>
-
-  <div class="sparkle sparkle-one">✦</div>
-  <div class="sparkle sparkle-two">♡</div>
-  <div class="sparkle sparkle-three">✧</div>
-  <div class="sparkle sparkle-four">✦</div>
-
-  <div class="site-shell">
-
-    <!-- HEADER -->
-    <header class="masthead">
-      <div class="masthead-top">
-        <a class="wordmark" href="index.html">BISH<span>STIM</span><sup>®</sup></a>
-        <p class="tagline">BIOTECH WEARABLE GARMENT LINE <span>♡</span></p>
-        <div class="status"><i></i> ONLINE & IN OUR OWN WORLD</div>
-      </div>
-
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="index.html" class="active">HOME</a>
-        <a href="about.html">THE STORY</a>
-        <a href="journal.html">DEVELOPMENT</a>
-        <a href="archive.html">PRODUCT LINE</a>
-        <a href="contact.html">SAY HELLO</a>
-        <a href="contact.html">FIND YOUR FREQUENCY</a>
-      </nav>
-
-      <div class="ticker">
-        <span>✦ GOOD THINGS LIVE HERE</span>
-        <span>♡ MAKE YOUR OWN RULES</span>
-        <span>✧ WELCOME TO BISHSTIM</span>
-        <span>★ GOOD THINGS LIVE HERE</span>
-      </div>
-    </header>
-
-    <!-- MAIN CONTENT -->
-    <main class="layout">
-
-      <!-- LEFT COLUMN -->
-      <aside class="left-column">
-
-        <section class="panel profile-panel">
-          <div class="panel-heading">
-            <span>THE GIRL / THE BRAND</span><span>✧ 01</span>
-          </div>
-
-          <div class="profile-art">
-            <div class="profile-sticker sticker-top">100%<br>YOU</div>
-            <div class="profile-monogram">B<span>G</span></div>
-            <div class="profile-sticker sticker-bottom">EST.<br>20XX ♡</div>
-          </div>
-
-          <h1 class="profile-name">BISHSTIM <span>♡</span></h1>
-          <p class="profile-blurb">A creative little universe for the curious, the nostalgic and the unapologetically extra.</p>
-
-          <div class="profile-facts">
-            <p><b>MOOD:</b> healing</p>
-            <p><b>LOCATION:</b> nervous system</p>
-            <p><b>CURRENT OBSESSION:</b> wearable wellness</p>
-          </div>
-
-          <a class="text-link" href="about.html">GET TO KNOW US ↗</a>
-        </section>
-
-        <section class="panel mini-panel">
-          <div class="panel-heading"><span>ABOUT THIS PLACE</span><span>♡</span></div>
-          <p class="handwritten">A space to collect ideas, find inspiration, get lost and have a little fun.</p>
-          <a class="arrow-link" href="about.html">READ OUR STORY <span>↗</span></a>
-        </section>
-
-        <!-- MINI NOW PLAYING PANEL -->
-        <section class="panel mini-panel music-panel">
-          <div class="panel-heading"><span>NOW PLAYING</span><span>♫</span></div>
-          <div class="track">
-            <div class="play-icon" aria-hidden="true">♫</div>
-            <div>
-              <b id="sideTrackTitle">SOLFEGGIO SOUND JOURNEY</b>
-              <small id="sideTrackFrequency">Choose a frequency below ♡</small>
-            </div>
-          </div>
-          <div class="fake-progress"><span id="sideProgress"></span></div>
-          <p class="tiny-note">♫ music makes everything better ♫</p>
-        </section>
-
-        <div class="side-quote">"Hydrating & Conductive for<br>Hurting & Healing Bodies"<span>♡</span></div>
-      </aside>
-
-      <!-- RIGHT COLUMN -->
-      <section class="right-column">
-
-        <section class="welcome panel">
-          <div class="welcome-copy">
-            <p class="eyebrow">★ YOU MADE IT ★</p>
-            <h2>Welcome to<br><em>our little world.</em></h2>
-            <p>Think of this as your personal backstage pass. Have a look around, click on something that catches your eye and stay awhile.</p>
-            <a class="pink-button" href="about.html">COME ON IN <span>↗</span></a>
-          </div>
-
-          <div class="welcome-doodle" aria-hidden="true">
-            <span class="doodle-heart">♡</span>
-            <span class="doodle-star">✦</span>
-            <span class="doodle-word">be<br>yourself!</span>
-            <span class="doodle-spark">✧</span>
-          </div>
-          <span class="corner-note">EST. IN A DAYDREAM</span>
-        </section>
-
-        <!-- SOLFEGGIO FREQUENCY ALBUM -->
-        <section class="panel solfeggio-panel">
-          <div class="panel-heading">
-            <span>♡ THE SOLFEGGIO COLLECTION</span>
-            <span>♫ 09 FREQUENCIES</span>
-          </div>
-          <p class="section-intro">Find your frequency. Stay awhile. ♡</p>
-
-          <div class="frequency-carousel" aria-label="Solfeggio frequency albums">
-            <button class="frequency-card freq-174" type="button" data-track="0">
-              <span>01 / GROUNDING</span><strong>174</strong><small>HZ · CALM</small><b>♡</b>
-            </button>
-            <button class="frequency-card freq-258" type="button" data-track="1">
-              <span>02 / BALANCE</span><strong>258</strong><small>HZ · RENEWAL</small><b>✧</b>
-            </button>
-            <button class="frequency-card freq-396" type="button" data-track="2">
-              <span>03 / RELEASE</span><strong>396</strong><small>HZ · FREEDOM</small><b>♡</b>
-            </button>
-            <button class="frequency-card freq-417" type="button" data-track="3">
-              <span>04 / CHANGE</span><strong>417</strong><small>HZ · NEW BEGINNINGS</small><b>✦</b>
-            </button>
-            <button class="frequency-card freq-528" type="button" data-track="4">
-              <span>05 / LOVE</span><strong>528</strong><small>HZ · HARMONY</small><b>♡</b>
-            </button>
-            <button class="frequency-card freq-639" type="button" data-track="5">
-              <span>06 / CONNECTION</span><strong>639</strong><small>HZ · LOVE</small><b>✧</b>
-            </button>
-            <button class="frequency-card freq-741" type="button" data-track="6">
-              <span>07 / CLARITY</span><strong>741</strong><small>HZ · EXPRESSION</small><b>♡</b>
-            </button>
-            <button class="frequency-card freq-852" type="button" data-track="7">
-              <span>08 / INTUITION</span><strong>852</strong><small>HZ · AWARENESS</small><b>✦</b>
-            </button>
-            <button class="frequency-card freq-963" type="button" data-track="8">
-              <span>09 / SPIRIT</span><strong>963</strong><small>HZ · PEACE</small><b>♡</b>
-            </button>
-          </div>
-          <p class="tiny-note album-note">♡ CLICK AN ALBUM TO LISTEN · SWIPE TO EXPLORE ♡</p>
-          <p class="audio-note">Music begins when you press play. Add your licensed audio files to the <code>audio</code> folder to activate the collection.</p>
-        </section>
-
-        
-<!-- BISHSTIM BRAINROT CINEMA -->
-<section class="panel brainrot-panel">
-  <div class="panel-heading">
-    <span>★ BRAINROT CINEMA ★</span>
-    <span class="brainrot-live">NOW SHOWING ♡</span>
-  </div>
-
-  <div class="brainrot-intro">
-    <p>WELCOME TO THE INTERNET'S WEIRD LITTLE CORNER.</p>
-    <h2>Just one more video...</h2>
-    <span>memes, chaos & questionable screen time ✧</span>
-  </div>
-
-  <div class="brainrot-screen">
-    <div class="brainrot-screen-top">
-      <span>♡ BISHSTIM TV</span>
-      <span>CHANNEL 001</span>
-    </div>
-
-    <video
-      id="brainrotVideo"
-      class="brainrot-video"
-      controls
-      autoplay
-      muted
-      loop
-      playsinline
-      preload="metadata"
-    >
-      <source src="videos/brainrot.mp4" type="video/mp4">
-      Your browser does not support video playback.
-    </video>
-
-    <div class="brainrot-caption">
-      <span>✦ CURRENTLY LOSING BRAIN CELLS ✦</span>
-      <span>♡ ENJOY THE CHAOS ♡</span>
-    </div>
-  </div>
-
-  <p class="brainrot-footer">
-    MADE WITH QUESTIONABLE HUMOUR & TOO MUCH INTERNET ACCESS.
-  </p>
+<div class="site-shell">
+<header class="masthead">
+ <div class="masthead-top"><a class="wordmark" href="#home">BISH<span>STIM</span><sup>®</sup></a><p class="tagline">WEARABLE WELLNESS · CREATIVE BIOTECH · COMMUNITY <span>♡</span></p><div class="status"><i></i> BUILDING IN PUBLIC</div></div>
+ <nav class="main-nav" aria-label="Main navigation">
+  <a class="active" href="#home">HOME</a><a href="#development">DEVELOPMENT</a><a href="#shop">PRODUCTS</a><a href="#research">RESEARCH</a><a href="#community">COMMUNITY</a><a href="#play">PLAY</a><a href="#contact">CONTACT</a>
+ </nav>
+ <div class="ticker"><span>✦ YOUR BODY, YOUR DATA, YOUR SAY</span><span>♡ EXPLORE THE BISHSTIM UNIVERSE</span><span>✧ DESIGN · DISCOVER · DEVELOP</span><span>★ GOOD THINGS LIVE HERE</span></div>
+</header>
+<main>
+<section id="home" class="layout section-anchor">
+ <aside class="left-column">
+  <section class="panel profile-panel"><div class="panel-heading"><span>THE BRAND PROFILE</span><span>✧ 01</span></div>
+   <div class="profile-art"><span class="profile-sticker sticker-top">100%<br>YOU</span><div class="profile-monogram">B<span>G</span></div><span class="profile-sticker sticker-bottom">EST.<br>IN PROGRESS ♡</span></div>
+   <h1 class="profile-name">BISHSTIM <span>♡</span></h1><p class="profile-blurb">A wearable wellness concept exploring the meeting point of fashion, comfort, technology and community-led design.</p>
+   <div class="profile-facts"><p><b>STATUS:</b> concept & development</p><p><b>MOOD:</b> curious / collaborative</p><p><b>FOCUS:</b> wearable systems</p><p><b>COMMUNITY:</b> you belong here</p></div><a class="text-link" href="#about">GET TO KNOW US ↗</a>
+  </section>
+  <section class="panel mini-panel"><div class="panel-heading"><span>CHOOSE YOUR SIDE QUEST</span><span>♡</span></div><div class="quick-links"><a href="#investors">✦ I'm an investor</a><a href="#shop">♡ I'm a curious customer</a><a href="#development">✎ I'm a designer / maker</a><a href="#research">⌕ I'm a researcher</a><a href="#community">☻ I'm here to share</a></div></section>
+  <section class="panel mini-panel"><div class="panel-heading"><span>NOW PLAYING</span><span>♫</span></div><p class="handwritten">A little sound for your little internet visit.</p><a class="arrow-link" href="#radio">OPEN BISHSTIM RADIO ↗</a></section>
+ </aside>
+ <div class="right-column">
+  <section class="welcome panel"><div class="welcome-copy"><p class="eyebrow">★ YOU MADE IT ★</p><h2>Welcome to<br><em>the BISHSTIM world.</em></h2><p>Part fashion studio, part research scrapbook, part community clubhouse. Find the corner that speaks to you.</p><a class="pink-button" href="#directory">EXPLORE THE SITE ↗</a></div><div class="welcome-doodle" aria-hidden="true"><span class="doodle-heart">♡</span><span class="doodle-star">✦</span><span class="doodle-word">be<br>yourself!</span><span class="doodle-spark">✧</span></div><span class="corner-note">A WORK IN PROGRESS, WITH LOVE</span></section>
+  <section id="about" class="panel content-panel section-anchor"><div class="panel-heading"><span>♡ WHAT IS BISHSTIM?</span><span>THE INTRO</span></div><div class="pad"><p class="eyebrow">FASHION MEETS FUNCTION — A CONCEPT IN DEVELOPMENT</p><h2 class="display-heading">Rethinking the way we wear wellness.</h2><p>BISHSTIM is an emerging wearable wellness and garment-system concept. The vision is to explore how thoughtfully designed clothing, modular components and carefully evaluated technologies might fit into everyday life.</p><p>This is a space to document the journey honestly: the ideas, the design decisions, the research questions, the prototypes and the feedback that helps shape what comes next.</p><div class="notice"><b>WHERE WE ARE:</b> Early-stage concept and product development. Features, performance, safety and benefits remain subject to research, testing and validation. Nothing here should be read as a proven medical treatment or device claim.</div><div class="button-row"><a class="pink-button" href="#development">SEE HOW IT'S DEVELOPING ↗</a><a class="outline-button" href="#community">HAVE YOUR SAY ↗</a></div></div></section>
+  <section id="directory" class="panel directory-panel section-anchor"><div class="panel-heading"><span>THE BISHSTIM DIRECTORY</span><span>PICK A DOOR ↗</span></div><p class="section-intro">No wrong turns. Just follow your curiosity.</p><div class="directory-grid">
+   <a class="directory-card card-pink" href="#development"><span class="card-number">01 / THE STUDIO</span><span class="card-icon">✎</span><strong>DEVELOPMENT</strong><small>Inside the garment system</small><span class="card-go">↗</span></a>
+   <a class="directory-card card-lilac" href="#shop"><span class="card-number">02 / THE SHOP</span><span class="card-icon">✧</span><strong>PRODUCT LINE</strong><small>Explore the collections</small><span class="card-go">↗</span></a>
+   <a class="directory-card card-blue" href="#research"><span class="card-number">03 / THE LIBRARY</span><span class="card-icon">▤</span><strong>RESEARCH</strong><small>Evidence, articles & questions</small><span class="card-go">↗</span></a>
+   <a class="directory-card card-yellow" href="#community"><span class="card-number">04 / THE PEOPLE</span><span class="card-icon">♡</span><strong>VALIDATION</strong><small>Stories and lived experience</small><span class="card-go">↗</span></a>
+   <a class="directory-card card-blue" href="#play"><span class="card-number">05 / YOUR TURN</span><span class="card-icon">★</span><strong>QUIZZES & GAMES</strong><small>Play, explore, give feedback</small><span class="card-go">↗</span></a>
+   <a class="directory-card card-pink" href="#investors"><span class="card-number">06 / THE BIG PICTURE</span><span class="card-icon">↗</span><strong>INVESTORS</strong><small>Vision, roadmap & partnerships</small><span class="card-go">↗</span></a>
+  </div></section>
+ </div>
 </section>
 
-        <section class="panel directory-panel">
-          <div class="panel-heading">
-            <span>THE BISHSTIM DIRECTORY</span>
-            <a href="archive.html">VIEW ALL ↗</a>
-          </div>
-          <p class="section-intro">Pick a door. You never know what you'll find.</p>
+<section id="development" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">THE DESIGN STUDIO / 001</p><h2 class="page-title">Development process<span>✧</span></h2><p class="section-lead">A living design board: from first sketch to wearable system. Components below are proposed areas of exploration, not a finished or validated product specification.</p></div><span class="issue-stamp">DESIGN<br>FILE Nº 01</span></div>
+ <div class="design-board">
+  <article class="design-note"><span class="note-number">A / THE GARMENT</span><div class="sketch-box"><div class="garment-shape tank-shape"></div><span class="sketch-label label-a">BASE LAYER</span><span class="sketch-label label-b">FIT / COMFORT</span></div><h3>01. Garment architecture</h3><p>Base layers and silhouettes: tank, spandex and quarter-zip concepts. Explore stretch, breathability, fit, seams, sizing and inclusive pattern development.</p></article>
+  <article class="design-note"><span class="note-number">B / THE INTERFACE</span><div class="sketch-box"><div class="module-shape">B<br>✧</div><span class="sketch-label label-a">REMOVABLE?</span><span class="sketch-label label-b">USER ACCESS</span></div><h3>02. Modular interface</h3><p>Investigate how any electronic or functional module could attach, detach, be cleaned, charged, stored and maintained without compromising garment comfort.</p></article>
+  <article class="design-note"><span class="note-number">C / THE CONTACT</span><div class="sketch-box"><div class="sensor-shape"><i></i><i></i><i></i></div><span class="sketch-label label-a">MATERIAL STUDY</span><span class="sketch-label label-b">SKIN CONTACT</span></div><h3>03. Contact materials</h3><p>Research skin-contact textiles, conductive material candidates, durability, irritation risks, washability and safe isolation of any electronics.</p></article>
+  <article class="design-note"><span class="note-number">D / THE SYSTEM</span><div class="sketch-box"><div class="system-orbit"><b>♡</b><i>↗</i><i>✧</i></div><span class="sketch-label label-a">POWER</span><span class="sketch-label label-b">CONTROL</span></div><h3>04. Electronics & controls</h3><p>Map possible power, control, connectivity and user feedback architecture. Define electrical, thermal, battery and electromagnetic safety requirements before prototyping.</p></article>
+ </div>
+ <div class="panel content-panel"><div class="panel-heading"><span>THE DEVELOPMENT ROADMAP</span><span>LIVE DOCUMENT</span></div><div class="roadmap"><div><b>01 · DISCOVER</b><p>Needs research, interviews and evidence review.</p></div><div><b>02 · DESIGN</b><p>Sketches, pattern studies and component selection.</p></div><div><b>03 · PROTOTYPE</b><p>Build and document testable iterations.</p></div><div><b>04 · TEST & REFINE</b><p>Usability, safety and performance evaluation.</p></div></div><p class="tiny-note">Roadmap stages are planned activities, not claims that testing has already been completed.</p></div>
+</section>
 
-          <div class="directory-grid">
-            <a class="directory-card card-pink" href="journal.html">
-              <span class="card-number">01 / WORDS</span><span class="card-icon">✎</span>
-              <strong>THE PROCESS</strong><small>BTS Development Process</small><span class="card-go">↗</span>
-            </a>
-            <a class="directory-card card-lilac" href="archive.html">
-              <span class="card-number">02 / FINDS</span><span class="card-icon">✧</span>
-              <strong>PRODUCT LINE</strong><small>Find your Fit & Function</small><span class="card-go">↗</span>
-            </a>
-            <a class="directory-card card-blue" href="moodboard.html">
-              <span class="card-number">03 / VISUALS</span><span class="card-icon">♡</span>
-              <strong>MOODBOARD</strong><small>proof of concept & research validation</small><span class="card-go">↗</span>
-            </a>
-            <a class="directory-card card-yellow" href="about.html">
-              <span class="card-number">04 / US</span><span class="card-icon">★</span>
-              <strong>THE STORY</strong><small>WWW BISHSTIM</small><span class="card-go">↗</span>
-            </a>
-          </div>
-        </section>
+<section id="shop" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">THE COLLECTION / 002</p><h2 class="page-title">The product universe<span>♡</span></h2><p class="section-lead">A family of ideas, each with its own personality. Current concepts and proposed launch categories — not all items are available for purchase.</p></div><span class="issue-stamp">COMING<br>INTO FORM</span></div>
+ <div class="collection-grid">
+  <article class="collection-card"><div class="collection-art art-bishstim"><span>01 / TECHWEAR</span><b>BISH<br>STIM</b><i>✧</i></div><div class="collection-copy"><h3>BISHSTIM</h3><p>Biotech-inspired wearable garment concepts.</p><ul><li>Tank top</li><li>Spandex / base layer</li><li>Quarter zip</li></ul><span class="coming-label">CORE CONCEPT LINE</span></div></article>
+  <article class="collection-card"><div class="collection-art art-sleepy"><span>02 / REST CLUB</span><b>SLEEPY<br>BISH</b><i>☾</i></div><div class="collection-copy"><h3>SLEEPYBISH</h3><p>Comfort-focused accessories for rest and sensory preferences.</p><ul><li>Sleep masks</li><li>Migraine comfort headband concept</li><li>Ear plugs</li></ul><span class="coming-label">CONCEPT COLLECTION</span></div></article>
+  <article class="collection-card"><div class="collection-art art-under"><span>03 / EVERYDAY</span><b>UNDER<br>BISH</b><i>♡</i></div><div class="collection-copy"><h3>UNDERBISH</h3><p>Intimate essentials with comfort and fit at the centre.</p><ul><li>Bra</li><li>Underwear</li><li>Socks</li></ul><span class="coming-label">CONCEPT COLLECTION</span></div></article>
+  <article class="collection-card"><div class="collection-art art-tee"><span>04 / EXPRESSION</span><b>TEE<br>BISH</b><i>★</i></div><div class="collection-copy"><h3>TEEBISH</h3><p>Graphic tees, internet humour and community-first merch.</p><ul><li>Statement tees</li><li>Limited graphic drops</li><li>Crowdfunding / community merch</li></ul><span class="coming-label">POTENTIAL FIRST MERCH DROP</span></div></article>
+  <article class="collection-card"><div class="collection-art art-bites"><span>05 / TEST KITCHEN</span><b>BISH<br>BITES</b><i>✦</i></div><div class="collection-copy"><h3>BISHBITES</h3><p>A proposed gummy concept and separate product-development pathway.</p><ul><li>Formulation research</li><li>Ingredient and regulatory review</li><li>Feasibility and safety assessment</li></ul><span class="coming-label">RESEARCH CONCEPT — NOT FOR SALE</span></div></article>
+  <article class="collection-card"><div class="collection-art art-next"><span>06 / FUTURE FILES</span><b>MORE<br>TO COME</b><i>＋</i></div><div class="collection-copy"><h3>THE NEXT THING</h3><p>Future collections should be shaped by evidence, feasibility and what the community actually needs.</p><ul><li>Ideas welcome</li><li>New categories in development</li></ul><a href="#involved" class="text-link">SUGGEST A PRODUCT ↗</a></div></article>
+ </div>
+ <div class="notice"><b>SHOP STATUS:</b> This MVP is a concept catalogue, not a live checkout. No products are currently offered for sale through this page. Any future ingestible product, including BISHBITES, needs appropriate formulation, food-safety, legal and regulatory review before testing with people or sale.</div>
+</section>
 
-        <section class="panel latest-panel">
-          <div class="panel-heading"><span>FRESH OFF THE PRESS</span><span class="new-label">NEW!</span></div>
-          <div class="latest-content">
-            <div class="issue-art">
-              <span>BG</span><small>ISSUE Nº 001</small><b>THE<br>GOOD<br>STUFF.</b><i>♡</i>
-            </div>
-            <div class="latest-text">
-              <p class="eyebrow">THE FIRST EDITION · COMING SOON</p>
-              <h3>A little something<br>to get us started.</h3>
-              <p>This is where new projects, favourite finds, updates and things we're excited about will live.</p>
-              <a class="text-link" href="journal.html">TAKE A PEEK ↗</a>
-            </div>
-          </div>
-        </section>
+<section id="research" class="page-section research-section section-anchor"><div class="section-top"><div><p class="eyebrow">THE DAILY BISH / RESEARCH DESK</p><h2 class="page-title">The research record<span>▤</span></h2><p class="section-lead">A living newspaper for papers, articles, questions and discoveries. Hover or tap a headline to open its clipping.</p></div><span class="issue-stamp">VOL. 01<br>FIELD NOTES</span></div>
+ <div class="newspaper"><div class="paper-masthead"><span>THE DAILY BISH</span><small>SCIENCE · TEXTILES · WELLBEING · DESIGN</small><span class="paper-date">THE EVIDENCE EDITION</span></div><div class="paper-banner">ALL THE RESEARCH THAT'S FIT TO QUESTION</div><div class="paper-grid">
+  <article class="paper-story featured"><span class="paper-kicker">FEATURE / 01 · GARMENT SYSTEMS</span><h3 tabindex="0" data-preview="p1">Can clothing become a more thoughtful interface?</h3><p>Explore the science and engineering of smart textiles, wearable sensors, conductive fibres and human-centred design.</p><div class="paper-preview" id="p1">CLIPPING 001<br><b>Research folder: Smart textiles</b><p>Attach a peer-reviewed paper, DOI or trusted technical source here. This is a research topic placeholder, not a cited study.</p></div><span class="paper-source">SOURCE: ADD VERIFIED PAPER / DOI</span></article>
+  <article class="paper-story"><span class="paper-kicker">MATERIALS / 02</span><h3 tabindex="0" data-preview="p2">The fabric of the future</h3><p>Skin-contact materials, breathability, textile durability and comfort.</p><div class="paper-preview" id="p2">CLIPPING 002<br><b>Research folder: Textile science</b><p>Add evidence on material properties, skin compatibility, washing and wear testing.</p></div><span class="paper-source">SOURCE: ADD VERIFIED PAPER / DOI</span></article>
+  <article class="paper-story"><span class="paper-kicker">HUMAN FACTORS / 03</span><h3 tabindex="0" data-preview="p3">Designing for different bodies</h3><p>Accessibility, inclusive sizing, sensory needs and participatory design.</p><div class="paper-preview" id="p3">CLIPPING 003<br><b>Research folder: Human-centred design</b><p>Add peer-reviewed research and standards relevant to inclusive wearable design.</p></div><span class="paper-source">SOURCE: ADD VERIFIED PAPER / DOI</span></article>
+  <article class="paper-story"><span class="paper-kicker">SAFETY / 04</span><h3 tabindex="0" data-preview="p4">What does responsible wearable testing look like?</h3><p>Electrical, thermal, biological, privacy and usability considerations.</p><div class="paper-preview" id="p4">CLIPPING 004<br><b>Research folder: Safety and validation</b><p>Add applicable standards, regulatory guidance and test protocols.</p></div><span class="paper-source">SOURCE: ADD VERIFIED PAPER / DOI</span></article>
+ </div><div class="paper-footer">READ CAREFULLY · CHECK THE SOURCE · KEEP ASKING QUESTIONS</div></div>
+ <p class="tiny-note">Research archive template. Replace each placeholder with a real article title, authors, publication, year, DOI or stable link, and a short balanced summary. Do not present a research topic as proof of a product benefit.</p>
+</section>
 
-        <section class="panel guestbook">
-          <div class="panel-heading"><span>THE GUESTBOOK</span><a href="contact.html">LEAVE A NOTE ↗</a></div>
-          <div class="guestbook-row">
-            <div class="guest-avatar">♡</div>
-            <div><b>YOU, PROBABLY</b><p>“Just stopping by to say hi!”</p></div>
-            <span class="guest-date">JUST NOW</span>
-          </div>
-          <div class="guestbook-row">
-            <div class="guest-avatar avatar-lilac">✦</div>
-            <div><b>THE INTERNET</b><p>“Make yourself at home.”</p></div>
-            <span class="guest-date">ALWAYS</span>
-          </div>
-        </section>
-      </section>
-    </main>
+<section id="community" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">THE PEOPLE ARE THE POINT / 003</p><h2 class="page-title">Community validation<span>♡</span></h2><p class="section-lead">A space for lived experience and honest feedback. Stories can guide better questions and design priorities; they are not clinical evidence that a product works.</p></div><span class="issue-stamp">YOUR VOICE<br>MATTERS</span></div>
+ <div class="community-layout"><div class="feed-column"><div class="feed-toolbar"><b>THE COMMUNITY FEED</b><span>STORIES / IDEAS / EXPERIENCES</span></div><article class="feed-post"><div class="post-avatar">♡</div><div><b>COMMUNITY PROMPT</b><small>STARTER QUESTION · NOT A REAL TESTIMONIAL</small><p>What makes a wearable comfortable enough that you actually want to use it every day?</p><span class="post-tags">#comfort #wearables #design</span></div></article><article class="feed-post"><div class="post-avatar avatar-lilac">✧</div><div><b>COMMUNITY PROMPT</b><small>STARTER QUESTION · NOT A REAL TESTIMONIAL</small><p>Which features matter most to you: softness, adjustability, discreet design, easy cleaning, or something else?</p><span class="post-tags">#inclusiveDesign #userNeeds</span></div></article><div id="communityPosts" aria-live="polite"></div></div>
+ <form id="storyForm" class="panel story-form"><div class="panel-heading"><span>LEAVE YOUR NOTE</span><span>♡</span></div><div class="pad"><label for="storyName">Display name (optional)</label><input id="storyName" maxlength="40" placeholder="Your nickname"><label for="storyText">Your experience or suggestion</label><textarea id="storyText" rows="5" maxlength="800" required placeholder="What would you like the BISHSTIM team to understand?"></textarea><label class="privacy-check"><input id="storyConsent" type="checkbox" required> I understand this demo displays my submission only in this browser. I will not include private medical details.</label><button class="pink-button" type="submit">POST TO THIS DEMO FEED ↗</button><p class="tiny-note">Demo only: this does not send or publish your story to a server. Avoid sharing sensitive health information.</p></div></form></div>
+</section>
 
-    <footer class="footer">
-      <span>© BISHSTIM 2026</span>
-      <span>MADE WITH A LITTLE BIT OF BIOPLASMA <b>♡</b></span>
-      <a href="#top">BACK TO TOP ↑</a>
-    </footer>
-  </div>
+<section id="involved" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">CO-CREATE WITH US / 004</p><h2 class="page-title">Get involved & have a say<span>✎</span></h2><p class="section-lead">BISHSTIM should be shaped with the people it hopes to serve. Help prioritise needs, features and design decisions.</p></div></div>
+ <div class="involve-grid"><article class="panel involve-card"><div class="panel-heading"><span>01 / MARKET RESEARCH</span><span>☑</span></div><div class="pad"><h3>Your needs, in your words.</h3><p>Link your market research survey here when ready. Explain what data is collected, why, how it is stored and who can access it before inviting responses.</p><a class="pink-button" href="mailto:hello@bishstim.com?subject=BISHSTIM%20survey%20link">SURVEY LINK COMING SOON ↗</a></div></article>
+ <form id="suggestionForm" class="panel involve-card"><div class="panel-heading"><span>02 / SUGGESTION BOX</span><span>♡</span></div><div class="pad"><h3>Tell us what we're missing.</h3><label for="ideaType">I'm sharing a...</label><select id="ideaType"><option>Product idea</option><option>Feature request</option><option>Design feedback</option><option>Research topic</option><option>Other suggestion</option></select><label for="ideaText">Your suggestion</label><textarea id="ideaText" rows="4" maxlength="800" required placeholder="I'd love to see..."></textarea><button class="pink-button" type="submit">SAVE MY DEMO SUGGESTION ↗</button><p id="suggestionStatus" class="tiny-note" aria-live="polite">Demo only — saved in this browser session.</p></div></form></div>
+</section>
 
-  <script>
-    // Add your own licensed MP3 files to the /audio folder using these filenames.
-    const tracks = [
-      { title: "Grounding & Calm", frequency: "174 Hz", src: "audio/174hz.mp3" },
-      { title: "Balance & Renewal", frequency: "258 Hz", src: "audio/258hz.mp3" },
-      { title: "Release & Freedom", frequency: "396 Hz", src: "audio/396hz.mp3" },
-      { title: "Change & New Beginnings", frequency: "417 Hz", src: "audio/417hz.mp3" },
-      { title: "Love & Harmony", frequency: "528 Hz", src: "audio/528hz.mp3" },
-      { title: "Love & Connection", frequency: "639 Hz", src: "audio/639hz.mp3" },
-      { title: "Clarity & Expression", frequency: "741 Hz", src: "audio/741hz.mp3" },
-      { title: "Intuition & Awareness", frequency: "852 Hz", src: "audio/852hz.mp3" },
-      { title: "Peace & Spiritual Connection", frequency: "963 Hz", src: "audio/963hz.mp3" }
-    ];
+<section id="play" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">THE FUN PART / 005</p><h2 class="page-title">Find your frequency<span>♫</span></h2><p class="section-lead">A playful magazine-style quiz that gives you a music-library recommendation. This is a preference-based entertainment experience, not a medical assessment or a clinically validated way to select device settings.</p></div><span class="issue-stamp">WHICH ONE<br>ARE YOU?</span></div>
+ <div class="quiz-shell panel"><div class="panel-heading"><span>✦ THE BISHSTIM PERSONALITY QUIZ</span><span>J-14 ENERGY</span></div><div class="pad" id="quiz"><p class="eyebrow">QUESTION 01 / 04</p><div class="quiz-progress"><span id="quizProgress"></span></div><h3 id="quizQuestion">Pick the vibe you want for your next little reset.</h3><div id="quizAnswers" class="quiz-answers"></div><div class="quiz-controls"><button id="quizBack" class="outline-button" type="button" disabled>← BACK</button><button id="quizNext" class="pink-button" type="button" disabled>NEXT ↗</button></div><div id="quizResult" class="quiz-result" hidden aria-live="polite"></div></div></div>
+ <div class="panel dressup-panel"><div class="panel-heading"><span>♡ BISHSTIM FIT CHECK STUDIO</span><span>STYLE YOURSELF</span></div><div class="dressup-grid"><div class="doll-stage"><div id="doll" class="doll"><div class="doll-hair"></div><div class="doll-head"></div><div id="dollTop" class="doll-top"></div><div class="doll-body"></div><div class="doll-legs"></div><div id="dollBottom" class="doll-bottom"></div></div><span class="doll-caption">YOUR MINI MUSE ✧</span></div><div class="dressup-controls"><h3>Build your BISHSTIM look.</h3><label for="topStyle">Top</label><select id="topStyle"><option value="tank">Tank top</option><option value="zip">Quarter zip</option><option value="tee">Graphic tee</option></select><label for="bottomStyle">Bottom</label><select id="bottomStyle"><option value="shorts">Spandex shorts</option><option value="leggings">Leggings</option></select><label for="fitColour">Colour mood</label><select id="fitColour"><option value="pink">Bubblegum pink</option><option value="sage">Sage green</option><option value="lilac">Lilac dream</option><option value="black">Midnight black</option><option value="blue">Ice blue</option></select><p class="tiny-note">Concept styling only — not a product preview or final garment design.</p></div></div></div>
+ <div class="mini-game-grid"><article class="panel"><div class="panel-heading"><span>GAME IDEA 01</span><span>✧</span></div><div class="pad"><h3>Build-a-bundle</h3><p>Pick your three must-have features and see a mock product bundle. Great for future preference research.</p><a class="text-link" href="#involved">SUGGEST FEATURES ↗</a></div></article><article class="panel"><div class="panel-heading"><span>GAME IDEA 02</span><span>♡</span></div><div class="pad"><h3>Design detective</h3><p>Spot the comfort, fit and accessibility improvements in a series of garment design scenarios.</p><a class="text-link" href="#involved">HELP DESIGN IT ↗</a></div></article></div>
+</section>
 
-    const audio = document.getElementById("bgAudio");
-    const playButton = document.getElementById("playPause");
-    const progress = document.getElementById("musicProgress");
-    let currentTrack = 0;
+<section id="radio" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">BISHSTIM RADIO / 006</p><h2 class="page-title">Your little music library<span>♫</span></h2><p class="section-lead">A nostalgic player for curated listening. Frequency labels are playlist themes, not established therapeutic prescriptions or guaranteed effects.</p></div><span class="issue-stamp">PRESS<br>PLAY ♫</span></div>
+ <div class="ipod"><div class="ipod-screen"><div class="ipod-top"><span>BISHSTIM RADIO</span><span>♫</span></div><div class="ipod-now"><div class="ipod-album" id="ipodAlbum">174</div><div><small>NOW SELECTED</small><h3 id="ipodTitle">GROUNDING & CALM</h3><p id="ipodFreq">174 Hz · playlist theme</p></div></div><div class="ipod-track"><span id="ipodTrackName">Add your licensed audio files to activate listening.</span><span>♡</span></div><div class="ipod-wheel"><button type="button" id="radioPrev">◀◀</button><button type="button" id="radioPlay">▶</button><button type="button" id="radioNext">▶▶</button></div></div><div class="ipod-library"><div class="ipod-library-head">PLAYLIST LIBRARY <span>09 ITEMS</span></div><div id="playlistList"></div></div><audio id="radioAudio" preload="none"></audio></div>
+</section>
 
-    const titleEl = document.getElementById("trackTitle");
-    const frequencyEl = document.getElementById("trackFrequency");
-    const sideTitleEl = document.getElementById("sideTrackTitle");
-    const sideFrequencyEl = document.getElementById("sideTrackFrequency");
+<section id="investors" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">THE BIG PICTURE / 007</p><h2 class="page-title">Investors & partnerships<span>↗</span></h2><p class="section-lead">A clear starting point for people interested in supporting, advising or collaborating with BISHSTIM.</p></div><span class="issue-stamp">LET'S<br>BUILD</span></div>
+ <div class="investor-grid"><article class="panel"><div class="panel-heading"><span>THE OPPORTUNITY</span></div><div class="pad"><h3>A design-led wearable wellness concept.</h3><p>BISHSTIM is exploring a portfolio approach: a core garment-system concept, adjacent comfort and lifestyle collections, community-led research and potential future product categories.</p></div></article><article class="panel"><div class="panel-heading"><span>WHAT WE'RE WORKING ON</span></div><div class="pad"><ul><li>Problem and user-needs discovery</li><li>Garment and component feasibility</li><li>Research and safety requirements</li><li>Prototype roadmap and validation plan</li><li>Early brand and community development</li></ul></div></article><article class="panel"><div class="panel-heading"><span>WHO WE'D LOVE TO MEET</span></div><div class="pad"><p>Textile engineers, garment manufacturers, electronics specialists, clinicians and researchers, regulatory advisors, product designers and aligned early-stage partners.</p><a class="pink-button" href="#contact">START A CONVERSATION ↗</a></div></article></div>
+</section>
 
-    function formatTime(value) {
-      if (!Number.isFinite(value)) return "0:00";
-      const mins = Math.floor(value / 60);
-      const secs = Math.floor(value % 60);
-      return mins + ":" + String(secs).padStart(2, "0");
-    }
+<section id="faq" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">GOOD TO KNOW / 008</p><h2 class="page-title">Frequently asked questions<span>?</span></h2></div></div><div class="faq-list">
+ <details><summary>Is BISHSTIM currently available to buy?</summary><p>No. This website presents an early-stage concept and product-family ideas. Availability and launch details will be shared when confirmed.</p></details>
+ <details><summary>Is BISHSTIM a medical device or treatment?</summary><p>No medical-device status or therapeutic efficacy is claimed here. Any future health-related functionality would require appropriate evidence, safety assessment and regulatory review.</p></details>
+ <details><summary>Are the frequency quiz results device settings?</summary><p>No. The quiz is an entertainment and playlist-discovery experience. It does not prescribe a setting or provide medical guidance.</p></details>
+ <details><summary>Can I contribute an idea or share my experience?</summary><p>Yes. Use the Get Involved section. The current forms are front-end demos and do not transmit submissions to BISHSTIM.</p></details>
+ <details><summary>Can I collaborate or invest?</summary><p>Use the contact details below to start a conversation. Specific fundraising terms and investment materials are not presented on this MVP.</p></details>
+</div></section>
 
-    function updateTrackDisplay() {
-      const track = tracks[currentTrack];
-      titleEl.textContent = track.title;
-      frequencyEl.textContent = track.frequency + " · SOLFEGGIO RADIO ♡";
-      sideTitleEl.textContent = track.title.toUpperCase();
-      sideFrequencyEl.textContent = track.frequency + " · NOW PLAYING ♡";
-
-      document.querySelectorAll(".frequency-card").forEach(card => {
-        const active = Number(card.dataset.track) === currentTrack;
-        card.classList.toggle("active", active);
-        if (active) card.setAttribute("aria-current", "true");
-        else card.removeAttribute("aria-current");
-      });
-    }
-
-    function loadTrack(index, shouldPlay = false) {
-      currentTrack = (index + tracks.length) % tracks.length;
-      audio.src = tracks[currentTrack].src;
-      audio.load();
-      updateTrackDisplay();
-      progress.value = 0;
-      document.getElementById("currentTime").textContent = "0:00";
-      document.getElementById("duration").textContent = "0:00";
-      document.getElementById("sideProgress").style.width = "0%";
-
-      if (shouldPlay) {
-        audio.play().then(() => {
-          playButton.textContent = "Ⅱ";
-          playButton.setAttribute("aria-label", "Pause music");
-        }).catch(() => {
-          playButton.textContent = "▶";
-          playButton.setAttribute("aria-label", "Play music");
-        });
-      } else {
-        playButton.textContent = "▶";
-        playButton.setAttribute("aria-label", "Play music");
-      }
-    }
-
-    function togglePlayback() {
-      if (audio.paused) {
-        if (!audio.src) loadTrack(currentTrack);
-        audio.play().then(() => {
-          playButton.textContent = "Ⅱ";
-          playButton.setAttribute("aria-label", "Pause music");
-        }).catch(() => {
-          playButton.textContent = "▶";
-          playButton.setAttribute("aria-label", "Play music");
-        });
-      } else {
-        audio.pause();
-        playButton.textContent = "▶";
-        playButton.setAttribute("aria-label", "Play music");
-      }
-    }
-
-    function goNext() {
-      loadTrack(currentTrack + 1, true);
-    }
-
-    function goPrevious() {
-      if (audio.currentTime > 3) {
-        audio.currentTime = 0;
-      } else {
-        loadTrack(currentTrack - 1, true);
-      }
-    }
-
-    playButton.addEventListener("click", togglePlayback);
-    document.getElementById("nextTrack").addEventListener("click", goNext);
-    document.getElementById("previousTrack").addEventListener("click", goPrevious);
-
-    document.getElementById("muteButton").addEventListener("click", function () {
-      audio.muted = !audio.muted;
-      this.textContent = audio.muted ? "×" : "♫";
-      this.setAttribute("aria-label", audio.muted ? "Unmute music" : "Mute music");
-    });
-
-    audio.addEventListener("ended", goNext);
-
-    audio.addEventListener("timeupdate", () => {
-      if (!Number.isFinite(audio.duration) || audio.duration <= 0) return;
-      const percent = (audio.currentTime / audio.duration) * 100;
-      progress.value = percent;
-      document.getElementById("currentTime").textContent = formatTime(audio.currentTime);
-      document.getElementById("duration").textContent = formatTime(audio.duration);
-      document.getElementById("sideProgress").style.width = percent + "%";
-    });
-
-    audio.addEventListener("play", () => {
-      playButton.textContent = "Ⅱ";
-      playButton.setAttribute("aria-label", "Pause music");
-    });
-
-    audio.addEventListener("pause", () => {
-      playButton.textContent = "▶";
-      playButton.setAttribute("aria-label", "Play music");
-    });
-
-    progress.addEventListener("input", () => {
-      if (Number.isFinite(audio.duration) && audio.duration > 0) {
-        audio.currentTime = (Number(progress.value) / 100) * audio.duration;
-      }
-    });
-
-    document.querySelectorAll(".frequency-card").forEach(card => {
-      card.addEventListener("click", () => {
-        loadTrack(Number(card.dataset.track), true);
-      });
-    });
-
-    // Load the first track, but do not autoplay: browsers block unsolicited audio.
-    loadTrack(0);
-  </script>
-</body>
-</html>
+<section id="contact" class="page-section section-anchor"><div class="section-top"><div><p class="eyebrow">SAY HELLO / 009</p><h2 class="page-title">Let's keep in touch<span>♡</span></h2><p class="section-lead">Questions, ideas, collaborations, press or just a friendly hello — we'd love to hear from you.</p></div></div><div class="contact-grid"><div class="panel"><div class="panel-heading"><span>THE INBOX</span><span>✉</span></div><div class="pad"><h3>Drop us a line.</h3><p>Replace this placeholder with your preferred public business email before launch.</p><a class="pink-button" href="mailto:hello@bishstim.com">EMAIL BISHSTIM ↗</a></div></div><div class="panel"><div class="panel-heading"><span>AROUND THE INTERNET</span><span>♡</span></div><div class="pad social-links"><a href="#contact">Instagram — add profile URL ↗</a><a href="#contact">TikTok — add profile URL ↗</a><a href="#contact">Pinterest — add profile URL ↗</a><a href="#contact">LinkedIn — add profile URL ↗</a></div></div></div></section>
+</main>
+<footer class="footer"><span>© BISHSTIM 2026</span><span>MADE WITH CURIOSITY & A LITTLE INTERNET MAGIC ♡</span><a href="#top">BACK TO TOP ↑</a></footer>
+</div>
+<script>
+const navLinks=[...document.querySelectorAll('.main-nav a')];const sections=[...document.querySelectorAll('.section-anchor')];const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-20% 0px -65% 0px'});sections.forEach(s=>observer.observe(s));
+document.querySelectorAll('[data-preview]').forEach(h=>{const show=()=>{document.querySelectorAll('.paper-preview').forEach(p=>p.classList.remove('show'));document.getElementById(h.dataset.preview).classList.add('show')};h.addEventListener('mouseenter',show);h.addEventListener('focus',show);h.addEventListener('click',show);h.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show()}})});
+function addDemoPost(name,body){const post=document.createElement('article');post.className='feed-post';const avatar=document.createElement('div');avatar.className='post-avatar';avatar.textContent='♡';const content=document.createElement('div');const author=document.createElement('b');author.textContent=name||'COMMUNITY MEMBER';const tag=document.createElement('small');tag.textContent='LOCAL DEMO SUBMISSION';const p=document.createElement('p');p.textContent=body;content.append(author,tag,p);post.append(avatar,content);document.getElementById('communityPosts').prepend(post)}
+document.getElementById('storyForm').addEventListener('submit',e=>{e.preventDefault();addDemoPost(document.getElementById('storyName').value,document.getElementById('storyText').value);e.target.reset()});
+document.getElementById('suggestionForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('suggestionStatus').textContent='Thanks! Your suggestion is shown only in this demo session; it has not been sent.';e.target.reset()});
+const quizQuestions=[{q:'Pick the vibe you want for your next little reset.',a:['Slow, soft and grounded','Fresh start energy','A little more focus','Connected and cosy'],v:[174,417,741,639]},{q:'Choose your ideal mini escape.',a:['A cosy blanket fort','A spontaneous new adventure','A clean desk and clear mind','A long chat with my favourite person'],v:[174,417,741,639]},{q:'Your current mood board is...',a:['Earthy neutrals and comfort','Bright colours and new ideas','Minimal, clean and focused','Warm, soft and romantic'],v:[396,417,741,528]},{q:'Choose a tiny reminder.',a:['Take it one moment at a time','You can begin again','Make space to think','Stay close to what matters'],v:[174,417,741,639]}];let qi=0,answers=[];const qEl=document.getElementById('quizQuestion'),aEl=document.getElementById('quizAnswers'),back=document.getElementById('quizBack'),next=document.getElementById('quizNext');function renderQuiz(){const q=quizQuestions[qi];document.querySelector('#quiz .eyebrow').textContent='QUESTION 0'+(qi+1)+' / 04';document.getElementById('quizProgress').style.width=((qi+1)/4*100)+'%';qEl.textContent=q.q;aEl.innerHTML='';q.a.forEach((v,i)=>{const label=document.createElement('label');label.className='quiz-option';const radio=document.createElement('input');radio.type='radio';radio.name='quizAnswer';radio.value=i;radio.checked=answers[qi]===i;radio.addEventListener('change',()=>{answers[qi]=i;next.disabled=false});label.append(radio,document.createTextNode(v));aEl.append(label)});back.disabled=qi===0;next.textContent=qi===3?'REVEAL MY VIBE ↗':'NEXT ↗';next.disabled=answers[qi]===undefined}renderQuiz();back.addEventListener('click',()=>{if(qi>0){qi--;renderQuiz()}});next.addEventListener('click',()=>{if(answers[qi]===undefined)return;if(qi<3){qi++;renderQuiz()}else{const tally={174:0,396:0,417:0,528:0,639:0,741:0};answers.forEach((v,i)=>{const f=quizQuestions[i].v[v];tally[f]=(tally[f]||0)+1});const freq=Number(Object.keys(tally).sort((a,b)=>tally[b]-tally[a])[0]);const names={174:'Grounding & calm',396:'Release & reset',417:'Fresh starts',528:'Love & harmony',639:'Connection',741:'Clarity'};const result=document.getElementById('quizResult');result.hidden=false;result.innerHTML='<p class="eyebrow">YOUR PLAYLIST MATCH</p><strong>'+freq+' Hz</strong><h3>'+names[freq]+'</h3><p>A playful mood match based on your answers — not a medical recommendation or device setting.</p><a class="pink-button" href="#radio" id="resultRadio">FIND THIS PLAYLIST ↗</a>';document.getElementById('resultRadio').addEventListener('click',()=>selectTrack(freq));}}});
+const outfits={tank:'tank',zip:'zip',tee:'tee'},colours={pink:'#ef86b6',sage:'#9ab79a',lilac:'#b7a5d7',black:'#39333d',blue:'#9bcbd7'};function updateDoll(){const top=document.getElementById('dollTop'),bottom=document.getElementById('dollBottom');top.className='doll-top '+outfits[document.getElementById('topStyle').value];bottom.className='doll-bottom '+document.getElementById('bottomStyle').value;const c=colours[document.getElementById('fitColour').value];top.style.background=c;bottom.style.background=c}['topStyle','bottomStyle','fitColour'].forEach(id=>document.getElementById(id).addEventListener('change',updateDoll));updateDoll();
+const tracks=[174,258,396,417,528,639,741,852,963].map((f,i)=>({f,title:['GROUNDING & CALM','BALANCE & RENEWAL','RELEASE & FREEDOM','CHANGE & NEW BEGINNINGS','LOVE & HARMONY','LOVE & CONNECTION','CLARITY & EXPRESSION','INTUITION & AWARENESS','PEACE & REFLECTION'][i],src:'audio/'+f+'hz.mp3'}));let ti=0;const audio=document.getElementById('radioAudio');function renderTracks(){document.getElementById('playlistList').innerHTML='';tracks.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.className='playlist-row'+(i===ti?' selected':'');b.innerHTML='<span class="playlist-index">0'+(i+1)+'</span><b>'+t.title+'</b><span>'+t.f+' HZ</span>';b.addEventListener('click',()=>selectTrack(t.f,true));document.getElementById('playlistList').append(b)})}function selectTrack(f,play=false){ti=Math.max(0,tracks.findIndex(t=>t.f===Number(f)));const t=tracks[ti];document.getElementById('ipodAlbum').textContent=t.f;document.getElementById('ipodTitle').textContent=t.title;document.getElementById('ipodFreq').textContent=t.f+' Hz · playlist theme';document.getElementById('ipodTrackName').textContent=t.src;audio.src=t.src;renderTracks();if(play)audio.play().catch(()=>{document.getElementById('ipodTrackName').textContent='Audio file not found yet — add '+t.src})}document.getElementById('radioPrev').addEventListener('click',()=>selectTrack(tracks[(ti+tracks.length-1)%tracks.length].f,true));document.getElementById('radioNext').addEventListener('click',()=>selectTrack(tracks[(ti+1)%tracks.length].f,true));document.getElementById('radioPlay').addEventListener('click',()=>{if(audio.paused)audio.play().catch(()=>document.getElementById('ipodTrackName').textContent='Add licensed audio files to the audio folder first.');else audio.pause()});audio.addEventListener('ended',()=>selectTrack(tracks[(ti+1)%tracks.length].f,true));selectTrack(174);
+</script>
+</body></html>
