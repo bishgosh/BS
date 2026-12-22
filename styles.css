@@ -1684,3 +1684,146 @@ body.home-myspace::before {
   .ms-friends-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
   .ms-comment small { display:none; }
 }
+
+
+/* ==================================================
+   HOMEPAGE STRUCTURE CORRECTION
+   Keep the classic MySpace two-column profile on desktop:
+   one stacked sidebar + one stacked main profile column.
+================================================== */
+.home-myspace .site-shell {
+  width: min(1040px, 100%);
+}
+.home-myspace .myspace-home {
+  width: 100%;
+  margin: 14px auto 0;
+  padding: 0;
+}
+.home-myspace .myspace-banner {
+  min-height: 112px;
+  margin: 0;
+  border: 2px solid #e7a1cb;
+  box-shadow: inset 0 0 0 3px #202331, 0 3px 0 #8ba9bd;
+}
+.home-myspace .myspace-columns {
+  display: grid;
+  grid-template-columns: minmax(235px, 0.78fr) minmax(0, 1.72fr);
+  align-items: start;
+  gap: 14px;
+  margin-top: 14px;
+}
+.home-myspace .myspace-sidebar {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  min-width: 0;
+}
+.home-myspace .myspace-main {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 14px;
+  min-width: 0;
+}
+.home-myspace .ms-card {
+  width: 100%;
+  border: 2px solid #9aabc0;
+  outline: 1px solid #fff;
+  outline-offset: -5px;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: 0 3px 0 #8297aa, 0 6px 14px #59788b20;
+}
+.home-myspace .ms-bar {
+  min-height: 34px;
+  padding: 8px 12px;
+  background: linear-gradient(90deg,#ed82bd 0%,#f3a8d1 58%,#c6e0e9 100%);
+  border-bottom: 1px solid #b66d9c;
+  color: #4a3b58;
+  font-size: 9px;
+}
+.home-myspace .ms-network-bar {
+  min-height: 34px;
+  padding: 9px 12px;
+  border-bottom: 1px solid #b9c9d6;
+  background: linear-gradient(90deg,#d9e8f4,#f4c6df 52%,#d4e9e2);
+  color: #476475;
+  font-weight: 700;
+}
+.home-myspace .ms-copy {
+  padding: 15px 17px 18px;
+  background: #fff;
+}
+.home-myspace .ms-copy h2 {
+  max-width: 620px;
+  font-size: clamp(25px,3vw,37px);
+}
+.home-myspace .ms-interests {
+  grid-template-columns: 1fr;
+  gap: 0;
+  padding: 0 12px 12px;
+  background: #fff;
+}
+.home-myspace .ms-interests article {
+  display: grid;
+  grid-template-columns: 34px minmax(0,1fr);
+  align-items: start;
+  gap: 10px;
+  padding: 11px 2px;
+  border: 0;
+  border-bottom: 1px solid #dce8e8;
+  background: #fff;
+}
+.home-myspace .ms-interests article:last-child { border-bottom: 0; }
+.home-myspace .ms-interests h3 { font-size: 10px; }
+.home-myspace .ms-interests p { max-width: 650px; font-size: 10px; }
+.home-myspace .ms-friends-grid {
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 10px;
+  padding: 13px 15px 10px;
+}
+.home-myspace .ms-friend-art {
+  aspect-ratio: 1.08;
+  border: 2px solid #fff;
+  outline: 1px solid #9db8c6;
+}
+.home-myspace .ms-friends-grid b { font-size: 8px; }
+.home-myspace .ms-comments .ms-bar a {
+  font: bold 8px "DM Mono",monospace;
+  text-decoration: underline;
+}
+.home-myspace .ms-comment {
+  min-height: 62px;
+  align-items: flex-start;
+  padding: 11px 13px;
+}
+.home-myspace .ms-comment-avatar { flex-basis: 36px; width: 36px; height: 36px; }
+.home-myspace .ms-comment p { font-size: 11px; }
+.home-myspace .ms-ipod {
+  max-width: 230px;
+  border-radius: 17px;
+}
+.home-myspace .ms-quick-links a {
+  min-height: 34px;
+  align-items: center;
+}
+@media (max-width: 700px) {
+  .home-myspace .myspace-columns {
+    grid-template-columns: minmax(0,1fr);
+  }
+  .home-myspace .myspace-sidebar {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    align-items: start;
+  }
+  .home-myspace .ms-profile { grid-column: 1 / -1; }
+  .home-myspace .ms-ipod-card,.home-myspace .myspace-sidebar > .ms-card:last-child { grid-column: auto; }
+}
+@media (max-width: 480px) {
+  .home-myspace .myspace-sidebar { grid-template-columns: minmax(0,1fr); }
+  .home-myspace .ms-profile { grid-column: auto; }
+  .home-myspace .ms-friends-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .home-myspace .ms-comment { gap: 8px; }
+  .home-myspace .ms-comment small { display: none; }
+}
